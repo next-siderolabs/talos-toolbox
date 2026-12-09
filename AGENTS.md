@@ -32,7 +32,8 @@ Two deliverables in one repo, both named `next-siderolabs/talos-toolbox`:
   main build and publish regardless. The intended flow is still branch → PR
   → OpenCode review → merge → image published; `opencode-review.yml` still
   runs the `review` check on every PR, and a `/oc` or `/opencode` comment
-  re-runs it on demand.
+  re-runs it on demand (only from repo collaborators: OWNER/MEMBER/
+  COLLABORATOR).
 - The review workflow skips fork PRs, so a fork PR can never pass the gate —
   always work on branches of the repo itself.
 - Renovate (config in `renovate.json`) automerges minor/patch/digest/pin bumps
@@ -51,10 +52,10 @@ Two deliverables in one repo, both named `next-siderolabs/talos-toolbox`:
   URLs strip the leading `v` (`${X_VERSION#v}`); check the URL pattern
   before assuming a new version will resolve.
 - Two verification stages: the install `RUN` only checks every binary exists
-  and is executable; the final `RUN` runs `--version` on a subset (talosctl,
-  kubectl, helm, just, sops, age, openstack). A new tool must be added to
-  both, or a broken binary can pass the build. Validate changes with
-  `docker build .`, not CI.
+  and is executable; the final `RUN` runs `--version` on a subset (python3,
+  openstack, talosctl, kubectl, helm, just, sops, age, govc). A new tool must
+  be added to both, or a broken binary can pass the build. Validate changes
+  with `docker build .`, not CI.
 
 ## Gotchas
 
