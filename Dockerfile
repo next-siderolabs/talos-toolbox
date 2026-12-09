@@ -1,7 +1,7 @@
 
 # syntax=docker/dockerfile:1
 
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 # ============================================================
 # Version pinning
@@ -13,25 +13,25 @@ ARG TALOSCTL_VERSION=v1.14.7
 
 # Kubernetes
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBECTL_VERSION=v1.37.3
+ARG KUBECTL_VERSION=v1.37.4
 
 # Helm
 # renovate: datasource=github-releases depName=helm/helm
-ARG HELM_VERSION=v4.3.2
+ARG HELM_VERSION=v4.3.3
 
 # Omni
 # renovate: datasource=github-releases depName=siderolabs/omni
-ARG OMNICTL_VERSION=v1.14.0
+ARG OMNICTL_VERSION=v1.14.2
 
 # Kubernetes utilities
 # renovate: datasource=github-releases depName=derailed/k9s
-ARG K9S_VERSION=v0.51.0
+ARG K9S_VERSION=v0.60.0
 
 # renovate: datasource=github-releases depName=ahmetb/kubectx
 ARG KUBECTX_VERSION=v0.11.0
 
 # renovate: datasource=github-releases depName=int128/kubelogin
-ARG KUBELOGIN_VERSION=v1.36.4
+ARG KUBELOGIN_VERSION=v1.36.5
 
 # Infrastructure tools
 # renovate: datasource=github-releases depName=postfinance/topf
@@ -41,14 +41,14 @@ ARG TOPF_VERSION=v0.6.2
 ARG GOVC_VERSION=v0.56.2
 
 # renovate: datasource=pypi depName=python-openstackclient
-ARG OPENSTACKCLIENT_VERSION=10.6.0
+ARG OPENSTACKCLIENT_VERSION=10.7.0
 
 # GitOps
 # renovate: datasource=github-releases depName=helmfile/helmfile
-ARG HELMFILE_VERSION=v1.8.5
+ARG HELMFILE_VERSION=v1.8.7
 
 # renovate: datasource=github-releases depName=databus23/helm-diff
-ARG HELM_DIFF_VERSION=v3.15.15
+ARG HELM_DIFF_VERSION=v3.15.16
 
 # renovate: datasource=github-releases depName=fluxcd/flux2
 ARG FLUX_VERSION=v2.10.1
@@ -57,7 +57,7 @@ ARG FLUX_VERSION=v2.10.1
 # shortcut: v1.17 removed dist/images/kubectl-ko (now Go code in cmd/), so
 # stay on the v1.16 line until the install is reworked
 # renovate: datasource=github-releases depName=kubeovn/kube-ovn
-ARG KUBE_OVN_VERSION=v1.16.20
+ARG KUBE_OVN_VERSION=v1.16.22
 
 # renovate: datasource=github-releases depName=cilium/cilium-cli
 ARG CILIUM_CLI_VERSION=v0.20.3
@@ -67,7 +67,7 @@ ARG CILIUM_CLI_VERSION=v0.20.3
 ARG SOPS_VERSION=v3.13.3
 
 # renovate: datasource=github-releases depName=FiloSottile/age
-ARG AGE_VERSION=v1.3.2
+ARG AGE_VERSION=v1.4.0
 
 # Developer tools
 # renovate: datasource=github-releases depName=casey/just
