@@ -35,7 +35,7 @@ ARG KUBELOGIN_VERSION=v1.36.4
 
 # Infrastructure tools
 # renovate: datasource=github-releases depName=postfinance/topf
-ARG TOPF_VERSION=v0.6.2
+ARG TOPF_VERSION=v0.7.0
 
 # renovate: datasource=github-releases depName=vmware/govmomi
 ARG GOVC_VERSION=v0.56.2
